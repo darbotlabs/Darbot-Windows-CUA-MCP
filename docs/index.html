@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Darbot-Windows-MCP documentation preview">
+  <title>Darbot-Windows-MCP documentation</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000;
+      --panel: rgba(255, 255, 255, .045);
+      --text: #f7fffc;
+      --muted: #a7bbb5;
+      --mint: #64f5c3;
+      --cyan: #66d9ef;
+      --amber: #ffc857;
+      --line: rgba(100, 245, 195, .24);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 1px 1px, rgba(100, 245, 195, .12) 1px, transparent 1.25px) 0 0 / 24px 24px,
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.6 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+    }
+    main {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 64px 0;
+    }
+    header, section {
+      background: var(--panel);
+      backdrop-filter: blur(10px);
+      border: 0;
+      padding: 28px;
+    }
+    header { margin-bottom: 20px; }
+    section + section { margin-top: 20px; }
+    h1, h2 { margin: 0 0 14px; line-height: 1.2; }
+    h1 { color: var(--mint); font-size: clamp(2rem, 5vw, 3.4rem); }
+    h2 { color: var(--cyan); font-size: 1.1rem; text-transform: uppercase; letter-spacing: .08em; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    a { color: var(--mint); text-underline-offset: 3px; }
+    a:hover { color: var(--cyan); }
+    code { color: var(--text); background: rgba(255, 255, 255, .06); padding: .15em .35em; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .action {
+      display: inline-block;
+      border: 1px solid var(--line);
+      padding: 10px 14px;
+      text-decoration: none;
+    }
+    .notice { border-left: 3px solid var(--amber); padding-left: 16px; }
+    ul { margin: 0; padding-left: 22px; }
+    li + li { margin-top: 6px; }
+    footer { color: var(--muted); font-size: .9rem; padding: 22px 4px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Darbot-Windows-MCP</h1>
+      <p>Verified documentation for the Python MCP server that connects AI agents to Windows desktop automation.</p>
+      <div class="actions">
+        <a class="action" href="index.md">Open the full documentation</a>
+        <a class="action" href="../README.md">Open the project README</a>
+        <a class="action" href="../TROUBLESHOOTING.md">Troubleshooting</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Start here</h2>
+      <ul>
+        <li><a href="index.md#setup">Setup from source</a> with Python 3.13+ and uv</li>
+        <li><a href="index.md#quick-start">Configure an MCP client</a> and verify the server</li>
+        <li><a href="index.md#architecture">Understand the source architecture</a></li>
+        <li><a href="index.md#tool-reference">Browse the 14 registered MCP tools</a></li>
+        <li><a href="index.md#source-evidence">Trace claims to source paths and revision evidence</a></li>
+      </ul>
+    </section>
+
+    <section class="notice">
+      <h2>Static fallback preview</h2>
+      <p>This page is a dependency-free local/static-hosting landing page. The repository has no documentation renderer and no tracked Pages workflow, so this file is not a claim that GitHub Pages is enabled or that the site has been published.</p>
+    </section>
+
+    <section>
+      <h2>Quick verification</h2>
+      <p><code>uv run python test_bug_bash.py</code></p>
+      <p>Run this on the target environment, then start the stdio server with <code>uv run python main.py</code>.</p>
+    </section>
+
+    <footer>
+      Evidence snapshot: revision 16be533bfdc51dea89eb126500f733c1a0248189.
+      Desktop actions and PowerShell execution require a trusted Windows environment.
+    </footer>
+  </main>
+</body>
+</html>
