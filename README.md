@@ -23,6 +23,14 @@
 
 **Darbot-Windows MCP** is a lightweight, open-source project that enables seamless integration between AI agents and the Windows operating system. Acting as an MCP server bridges the gap between LLMs and the Windows operating system, allowing agents to perform tasks such as **file navigation, application control, UI interaction, QA testing,** and more.
 
+## 📚 Documentation
+
+Start with the [documentation landing page](docs/index.md) for the verified setup,
+quick start, architecture, configuration, tool reference, troubleshooting, and
+source-evidence map. A dependency-free
+[HTML preview](docs/index.html) is also provided for local and static hosting
+because this repository does not include a documentation framework.
+
 ## 🎥 Demos
 
 <https://github.com/user-attachments/assets/d0e7ed1d-6189-4de6-838a-5ef8e1cad54e>
@@ -56,7 +64,7 @@
 
 ### Prerequisites
 
-- Python 3.13+ (3.8+ minimum)
+- Python 3.13+
 - UV (Package Manager) from Astral-sh
 - Windows OS (recommended - limited functionality on other platforms)
 - MCP Client: Anthropic Claude Desktop or Gemini CLI
@@ -108,7 +116,10 @@ The wizard will guide you through installation and configuration.
 
 #### Claude Desktop
 
-1. Navigate to `%USERPROFILE%/.claude` (Windows) or `~/.claude` (macOS/Linux) and open `claude_desktop_config.json`.
+1. Open Claude Desktop's `claude_desktop_config.json`:
+   - **Windows:** `%USERPROFILE%\AppData\Roaming\Claude\claude_desktop_config.json`
+   - **macOS:** `~/Library/Application Support/Claude/claude_desktop_config.json`
+   - **Linux:** `~/.config/Claude/claude_desktop_config.json`
 
 2. Add the `darbot-windows-mcp` config and save:
 
@@ -151,17 +162,17 @@ Claude can access the following tools to interact with Windows:
 
 - `Click-Tool`: Click on the screen at the given coordinates.
 - `Type-Tool`: Type text on an element (optionally clears existing text).
+- `Switch-Tool`: Switch to and foreground an open application.
 - `Clipboard-Tool`: Copy or paste using the system clipboard.
 - `Scroll-Tool`: Scroll vertically or horizontally on the window or specific regions.
 - `Drag-Tool`: Drag from one point to another.
 - `Move-Tool`: Move mouse pointer.
-- `Shortcut-Tool`: Press keyboard shortcuts (`Ctrl+c`, `Alt+Tab`, etc).
+- `Shortcut-Tool`: Press keyboard shortcuts (`Ctrl+c`, `Alt+Tab`, etc.).
 - `Key-Tool`: Press a single key.
 - `Wait-Tool`: Pause for a defined duration.
 - `State-Tool`: Combined snapshot of active apps and interactive, textual and scrollable elements along with screenshot of the desktop.
-- `Screenshot-Tool`: Capture a screenshot of the desktop.
 - `Launch-Tool`: To launch an application from the start menu.
-- `Shell-Tool`: To execute PowerShell commands.
+- `Powershell-Tool`: To execute PowerShell commands.
 - `Scrape-Tool`: To scrape the entire webpage for information.
 
 ## Star History
@@ -193,7 +204,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🤝Contributing
 
-Contributions are welcome! Please see [CONTRIBUTING](CONTRIBUTING) for setup instructions and development guidelines.
+Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for setup instructions and development guidelines.
 
 Made with ❤️ by [Darbot Labs](https://github.com/darbotlabs)
 
